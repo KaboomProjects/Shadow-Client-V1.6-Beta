@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "shadowclient",
+  "version": "${version}",
+  "name": "Shadow Client",
+  "description": "Standalone client mod: Liquid Glass menu, client-side anticheat, anti-vanish, lyrics, texture pack mixer and more.",
+  "authors": ["Shadow Client"],
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.shadowclient.ShadowClient"]
+  },
+  "mixins": ["shadowclient.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
